@@ -26,5 +26,16 @@ mevalar = ("olma", 'banan', 'gilos', 'nok', 'kivi')
 # for i in range(5):
 #     print(mevalar[i])
 
-for i in mevalar:
-    print(i)
+# for i in mevalar:
+#     print(i)
+
+# tuple1 = (1,2,3,4)
+# tuple2 = (5,6,7,8,9)
+# tuple3 = tuple1 + tuple2
+# print(tuple3)
+
+
+matn = "hello world"
+tuple1 = ("olma", 'banan', 1,2,3)
+print(len(matn))
+print(len(tuple1))
