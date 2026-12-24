@@ -50,7 +50,17 @@ def power(a, b):
 #     print(i)
 
 
-def func2(**kwargs):
-    print(kwargs['ism'])
+# def func2(**kwargs):
+#     print(kwargs['ism'])
 
-func2(a=3, b=8, c=4, ism='Ali', yosh=19, manzil='Toshkent')
+# func2(a=3, b=8, c=4, ism='Ali', yosh=19, manzil='Toshkent')
+
+
+def func3(a,b):
+    return a+b
+
+func4 = lambda a,b: a+b
+print(func4(2,3))
+
+func4 = lambda a,b: a-b
+print(func4(4,20))
