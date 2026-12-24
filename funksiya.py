@@ -66,18 +66,25 @@ def power(a, b):
 # print(func4(4,20))
 
 
-nums = [2,3,5,3,6,8,9,5,3,2,43]
+# nums = [2,3,5,3,6,8,9,5,3,2,43]
 
-nums2 = []
-for i in nums:
-    if i%2==0:
-        nums2.append(i)
-print(nums2)
+# nums2 = []
+# for i in nums:
+#     if i%2==0:
+#         nums2.append(i)
+# print(nums2)
 
-def func(n):
-    return n%2==0
-nums2 = list(filter(func, nums))
-print(nums2)
+# def func(n):
+#     return n%2==0
+# nums2 = list(filter(func, nums))
+# print(nums2)
 
-nums2 = list(filter(lambda n: n%2==0, nums))
-print(nums2)
+# nums2 = list(filter(lambda n: n%2==0, nums))
+# print(nums2)
+
+
+
+names = ['asilBEK', 'ASADbek', 'TalGAT', 'DilShod', 'ArsLONbek']
+
+names2 = list(map(lambda n: n.title(), names))
+print(names2)
