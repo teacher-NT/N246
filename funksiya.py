@@ -20,7 +20,7 @@ def add_nums(a, b):
 def add_nums2(a:int, b:int) -> int:
     print(a+b)
 
-add_nums2()
+# add_nums2()
 
 
 # Return funksiya
@@ -36,3 +36,21 @@ def power(a, b):
 # a = power(2,5)
 # print(a)
 # print(power(2, 4))
+
+
+# def func(*k):
+#     if len(k) > 3:
+#         print("Endi oshib ketdi")
+#         return
+#     print(k)
+
+# func(1,2,3,4,5,6)
+
+# for i in range(10, 20, 2):
+#     print(i)
+
+
+def func2(**kwargs):
+    print(kwargs['ism'])
+
+func2(a=3, b=8, c=4, ism='Ali', yosh=19, manzil='Toshkent')
