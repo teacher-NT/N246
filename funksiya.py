@@ -56,11 +56,28 @@ def power(a, b):
 # func2(a=3, b=8, c=4, ism='Ali', yosh=19, manzil='Toshkent')
 
 
-def func3(a,b):
-    return a+b
+# def func3(a,b):
+#     return a+b
 
-func4 = lambda a,b: a+b
-print(func4(2,3))
+# func4 = lambda a,b: a+b
+# print(func4(2,3))
 
-func4 = lambda a,b: a-b
-print(func4(4,20))
+# func4 = lambda a,b: a-b
+# print(func4(4,20))
+
+
+nums = [2,3,5,3,6,8,9,5,3,2,43]
+
+nums2 = []
+for i in nums:
+    if i%2==0:
+        nums2.append(i)
+print(nums2)
+
+def func(n):
+    return n%2==0
+nums2 = list(filter(func, nums))
+print(nums2)
+
+nums2 = list(filter(lambda n: n%2==0, nums))
+print(nums2)
